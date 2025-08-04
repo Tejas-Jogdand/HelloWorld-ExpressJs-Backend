@@ -1,0 +1,24 @@
+{
+  "name": "helloworld-expressjs-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tejas-Jogdand/HelloWorld-ExpressJs-Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Tejas-Jogdand/HelloWorld-ExpressJs-Backend/issues"
+  },
+  "homepage": "https://github.com/Tejas-Jogdand/HelloWorld-ExpressJs-Backend#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
